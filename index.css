@@ -1,0 +1,262 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.imga{
+    width: 60px;
+    height: 40px;
+}
+.titlelog{
+ width: 50px;
+
+}
+#na:hover{
+    background-color:rgb(84, 73, 73) !important ;
+    
+}
+.bor:hover{
+    background-color: rgb(84, 73, 73);
+    border:1px solid rgb(30, 27, 27);
+    border-radius: 8px;
+    margin-bottom: 2px;
+    padding-left: 2px;
+    padding-right: 2px;
+    color :white;
+
+}
+.bor{
+    background-color: darkgrey ;
+    border:1px solid white;
+    border-radius: 8px;
+    margin-bottom: 2px;
+    
+    color: black;
+    text-align: center;
+}
+.ima{
+    width: 20px;
+    height: 20px;
+}
+#de{
+    text-align: center;
+    display: inline-block;
+}
+.an:hover{
+    background-color: blue;
+    color:white !important;
+    text-align: center !important;
+    border:1px solid blue;
+    border-radius: 15px;
+    margin-right: 1px !important;
+    margin-left: 6px !important;
+    margin-top: 0px !important;
+    margin-bottom: 0px !important;
+    padding-left: 8px !important;
+
+}
+.an:active{
+    background-color: red;
+    
+}
+.kala{
+    border: 1px solid green;
+    background-color: green;
+    color: white;
+    border-radius: 15px;
+    font-size: 40px;
+   text-decoration: none;
+   border-width: 20px; 
+   box-shadow: 0px 0px 50px white;
+}
+.kala:hover{
+    border: 1px solid green;
+    background-color: blueviolet;
+    color: white;
+    box-shadow: 0px 0px 30px red;
+   
+}
+.kala:active{
+    
+    background-color: blue;
+    color: rgb(255, 0, 200);
+   
+}
+/* #tofix{
+
+    /* border-bottom: 2px solid rgb(131, 66, 66)!important;
+    border-top: 2px solid rgb(131, 66, 66) !important;
+    margin-top: 10px !important;
+    padding-top: 8px !important;
+    padding-bottom: 8px  !important;
+    padding-left: 4px  !important;
+    padding-right: 50px  !important;
+    background-color:rgb(234, 226, 226) !important; */
+    /* position: fixed  !important;
+    position: top !important;
+    right: 0px !important;
+width: 100%  !important;
+top:0%  !important;
+} */ 
+#comfort{
+    
+    text-align: end !important;
+    position: fixed !important;
+    bottom: 5px !important;
+    right :0px !important;
+}
+.logo{
+    width:50px;
+    
+}
+#ins{
+    width: 85px;
+}
+#spoti{
+    width: 40px;
+    
+}
+#spotify{
+    margin-right: 20px;
+}
+#what{
+    margin-right: 14px;
+}
+#safe{
+    display: inline;
+}
+.st{
+    border:4px black;
+    border-style: inset ;
+   border-radius: 25px; 
+   background-color: bisque;
+    width: 300px;
+    height:400px;
+    margin-top: 60px;
+    margin-left: 63px;
+    box-shadow: 0px 0px 25px;
+    
+    
+   
+}
+#dt{
+    display: flex;
+    flex-wrap: wrap;
+    
+
+    margin-top:0px;
+    margin-bottom: 10px;
+    padding-top: 250px;
+
+    
+}
+.head{
+    text-align: center;
+    padding-top: 10px;
+    color: chocolate;
+    text-decoration: none;
+    font-style: oblique;
+    padding-left: 2px;
+    padding-right: 2px;
+
+    
+}
+.head:active{
+    color:rgb(5, 117, 158);
+}
+a{
+    text-decoration: none;
+    color:rgb(10, 66, 4);
+}
+.imgstyle{
+width:277px;
+height: 180px;
+margin-left: 8px;
+margin-top: 3px;
+}
+.parastyle{
+    text-align: center;
+    margin-top:10px;
+    font-size:17px;
+    color:darkcyan;
+    margin-bottom: 30px;
+}
+a:active{
+    color:aqua;
+}
+.ho:hover{
+    background-color: rgb(176, 201, 37);
+    
+    
+    }
+    .head:hover{
+    color:white;
+    }
+    a:hover{
+        color: darkblue;
+    }
+    #wq{
+        width:600px;
+        margin-left: 500px;
+        margin-top: 300px;
+        margin-bottom: 20px;
+    }
+    .head:active{
+        color:black;
+    }
+    .footer1{
+        background-color: rgb(75, 75, 75);
+        margin: 0px;
+        color: white;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+    }
+    .copyright{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    
+    }
+    
+    .copyright input{
+        width: 50%;
+        margin: 10px auto;
+    }
+    
+    .footer_links{
+        list-style: none;
+    }
+    
+    .footer_links li{
+        text-align: center;
+        margin: 10px;
+    }
+    
+    .footer_links a{
+        color: white;
+    }
+    
+    .footer_links a:hover{
+        text-decoration: underline;
+    }
+    
+    .social_links{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        list-style: none;
+    }
+    
+    .social_links a{
+        margin: 20px;
+        color: white;
+        text-align: center;
+    }
+    
+    .social_links a:hover{
+        text-decoration: underline;
+    }
+    
